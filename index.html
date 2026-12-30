@@ -49,9 +49,9 @@ header .wrap{min-height:76px;display:flex;align-items:center;justify-content:spa
 .experience h3,.other h3{font-size:20px;line-height:1.2;margin-bottom:8px}
 .experience p,.other p{color:var(--muted)}
 .experience p{max-width:76ch}
-.other summary{cursor:pointer;font-weight:750;color:var(--lime)}
+.other{padding:0;background:transparent;border:0}.other summary{cursor:pointer;min-height:44px;width:fit-content;padding:10px 0;font-size:14px;font-weight:650;color:var(--muted)}.other summary:hover{color:var(--text)}
 .other summary:focus-visible{outline:2px solid var(--lime);outline-offset:5px}
-.other-grid{display:grid;gap:16px;margin-top:16px}
+.other-grid{display:grid;gap:16px;margin-top:12px}.other-label{font-size:14px;font-weight:700;margin-top:20px}.other h3{font-size:17px}.other p{font-size:15px}
 @media(max-width:800px){.project,.project:nth-child(-n+2){grid-column:span 3}}
 @media(max-width:580px){.project,.project:nth-child(-n+2){grid-column:auto}.approach-grid,.other-grid{grid-template-columns:1fr}}
 </style>
@@ -97,9 +97,21 @@ header .wrap{min-height:76px;display:flex;align-items:center;justify-content:spa
 <p>Мой профессиональный опыт включает предпринимательство и архитектуру ИТ-систем. Проектировал интеграции корпоративных систем и хранилища данных (DWH), работал с большими объёмами данных, процессами ETL и аналитикой. Этот опыт помогает выбирать архитектуру и стратегию развития систем с учётом того, как устроен бизнес.</p>
 </div>
 <details class="other"><summary>Разное</summary>
+<p class="other-label">Другие проекты</p>
 <div class="other-grid">
 <article><h3>Онлайн-переводчик</h3><p>Показывает обратный перевод, чтобы сверить смысл.</p></article>
 <article><h3>Поисковик IPTV-каналов</h3><p>Помогает найти телеканалы, доступные через интернет.</p></article>
+</div>
+<p class="other-label">Примеры решений, которые можно разработать</p>
+<div class="other-grid">
+<article><h3>Агент обработки входящих заявок</h3><p>Разбирает обращения, уточняет детали и передаёт задачу нужному специалисту.</p></article>
+<article><h3>Корпоративный помощник по документам</h3><p>Находит ответы во внутренних материалах и даёт ссылки на источники.</p></article>
+<article><h3>Ассистент отдела продаж</h3><p>Готовит резюме встречи и проект письма с договорённостями.</p></article>
+<article><h3>Агент подготовки коммерческих предложений</h3><p>Собирает черновик предложения по брифу, каталогу и согласованному шаблону.</p></article>
+<article><h3>Мониторинг качества данных</h3><p>Замечает задержки загрузок, пропуски и неожиданные изменения в данных.</p></article>
+<article><h3>Управленческие отчёты из нескольких систем</h3><p>Сводит данные и готовит краткий обзор отклонений по показателям.</p></article>
+<article><h3>Помощник для адаптации сотрудников</h3><p>Подбирает инструкции для роли и помогает пройти первые рабочие шаги.</p></article>
+<article><h3>Разбор обратной связи клиентов</h3><p>Группирует отзывы по темам и помогает выделить частые причины обращений.</p></article>
 </div>
 </details>
 </section>
