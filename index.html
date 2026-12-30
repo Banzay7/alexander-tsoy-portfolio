@@ -43,6 +43,17 @@ header .wrap{min-height:76px;display:flex;align-items:center;justify-content:spa
   .actions .button{width:100%}
   .role{max-width:32ch}
 }
+.approach-grid,.other-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.project,.project:nth-child(-n+2){grid-column:span 2}
+.experience,.other{margin-top:16px;padding:clamp(16px,3vw,24px);border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.experience h3,.other h3{font-size:20px;line-height:1.2;margin-bottom:8px}
+.experience p,.other p{color:var(--muted)}
+.experience p{max-width:76ch}
+.other summary{cursor:pointer;font-weight:750;color:var(--lime)}
+.other summary:focus-visible{outline:2px solid var(--lime);outline-offset:5px}
+.other-grid{display:grid;gap:16px;margin-top:16px}
+@media(max-width:800px){.project,.project:nth-child(-n+2){grid-column:span 3}}
+@media(max-width:580px){.project,.project:nth-child(-n+2){grid-column:auto}.approach-grid,.other-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
@@ -54,9 +65,9 @@ header .wrap{min-height:76px;display:flex;align-items:center;justify-content:spa
 <section class="wrap hero" aria-labelledby="hero-title">
 <div class="hero-copy">
 <p class="role">Александр Цой · Предприниматель и ИТ-архитектор</p>
-<h1 id="hero-title">Создаю продукты и <em>внедряю ИИ в бизнес</em></h1>
-<p class="intro">Помогаю запустить первую версию продукта, поручить рутину ИИ-агенту или подключить ИИ к действующим системам. Опираюсь на опыт проектирования корпоративных систем и интеграции данных.</p>
-<div class="actions"><a class="button" href="#brief">Составить бриф <span aria-hidden="true">↗</span></a><a class="quiet" href="#projects">Смотреть проекты</a></div>
+<h1 id="hero-title">Нахожу точки роста. <em>Превращаю идеи в продукты.</em></h1>
+<p class="intro">Помогаю собственникам и руководителям найти, где бизнес может расти и какие процессы пора упростить. Предлагаю конкретные шаги, разрабатываю ПО и внедряю ИИ-агентов.</p>
+<div class="actions"><a class="button" href="#brief">Составить бриф <span aria-hidden="true">↗</span></a><a class="quiet" href="#services">Чем могу помочь</a></div>
 </div>
 <aside class="hero-note" aria-label="Опыт в цифрах">
 <dl class="stats">
@@ -65,29 +76,38 @@ header .wrap{min-height:76px;display:flex;align-items:center;justify-content:spa
 </dl>
 </aside>
 </section>
-<section class="wrap approach" aria-labelledby="approach-title">
+<section class="wrap approach" id="services" aria-labelledby="approach-title">
 <h2 id="approach-title">С чем ко мне обращаются</h2>
 <div class="approach-grid">
-<article><h3>Запустить продукт</h3><p>Собрать первую рабочую версию и проверить её с пользователями до того, как вкладываться в полную разработку.</p></article>
-<article><h3>Автоматизировать рутину</h3><p>Поручить агенту повторяющиеся задачи, например разбор заявок или подготовку отчётов, и определить, где решение остаётся за человеком.</p></article>
-<article><h3>Подключить ИИ к вашим системам</h3><p>Дать агенту доступ к нужным данным и инструментам в рамках заданных прав и встроить его в рабочий процесс команды.</p></article>
+<article><h3>Найти точки роста</h3><p>Разберём, где бизнес теряет время или упускает возможности. Предложу, что изменить в продукте или процессе и с чего начать.</p></article>
+<article><h3>Довести идею до запуска</h3><p>Уточним, для кого продукт и какую задачу он решает. Спроектирую решение, соберу первую версию и помогу довести её до запуска.</p></article>
+<article><h3>Внедрить ИИ-агента</h3><p>Выберем, какие повторяющиеся задачи поручить агенту и где решение должно оставаться за человеком.</p></article>
+<article><h3>Связать ИИ с вашими системами</h3><p>Подключу агента к нужным данным и инструментам, чтобы он мог работать в действующих процессах команды.</p></article>
 </div>
 </section>
 <section class="wrap projects" id="projects" aria-labelledby="projects-title">
 <h2 id="projects-title">Последние проекты</h2>
 <div class="grid">
+<article class="project"><span>Недвижимость</span><h3>ПО для агентства недвижимости</h3><p>Приложение для рабочих задач агентства.</p></article>
 <article class="project"><span>Умный дом</span><h3>Агенты умного дома</h3><p>Трёхуровневая модель ИИ-агентов для управления умным домом.</p></article>
 <article class="project"><span>Здоровье</span><h3>Агент по здоровью</h3><p>ИИ-помощник для повседневных задач, связанных со здоровьем.</p></article>
-<article class="project"><span>Перевод</span><h3>Онлайн-переводчик</h3><p>Переводит текст и показывает обратный перевод, чтобы можно было сверить смысл.</p></article>
-<article class="project"><span>IPTV</span><h3>Поисковик IPTV-каналов</h3><p>Поиск телеканалов, доступных через интернет.</p></article>
-<article class="project"><span>Недвижимость</span><h3>ПО для агентства недвижимости</h3><p>Приложение, разработанное под рабочие задачи агентства недвижимости.</p></article>
 </div>
+<div class="experience">
+<h3>Опыт с корпоративными данными</h3>
+<p>Проектировал интеграции корпоративных систем и хранилища данных (DWH), работал с большими объёмами данных, процессами ETL и аналитикой. Этот опыт помогает выбирать архитектуру и стратегию развития систем с учётом того, как устроен бизнес.</p>
+</div>
+<details class="other"><summary>Разное</summary>
+<div class="other-grid">
+<article><h3>Онлайн-переводчик</h3><p>Показывает обратный перевод, чтобы сверить смысл.</p></article>
+<article><h3>Поисковик IPTV-каналов</h3><p>Помогает найти телеканалы, доступные через интернет.</p></article>
+</div>
+</details>
 </section>
 <section class="wrap brief" id="brief" aria-labelledby="brief-title">
 <div><h2 id="brief-title">Какую задачу решаем?</h2><p>Хватит нескольких строк. Опишите, как всё устроено сейчас, что хотите изменить и по чему поймём, что решение сработало. Скопируйте бриф, чтобы сохранить его для обсуждения.</p></div>
-<div><label for="project">Ваш бриф</label><textarea id="project" rows="5">Что хотите запустить или улучшить?
-Как сейчас работает этот процесс?
-Как поймём, что решение сработало?</textarea>
+<div><label for="project">Ваш бриф</label><textarea id="project" rows="5">Как сейчас устроен процесс или в чём идея?
+Где теряется время или что мешает росту?
+Какой результат хотите получить?</textarea>
 <button type="button" class="button" id="copy">Скопировать бриф <span aria-hidden="true">↗</span></button>
 <output id="feedback" aria-live="polite"></output></div>
 </section>
